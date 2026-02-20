@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    box-sizing: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.world{
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+}
+/*Execício 1 css*/
+#block p{
+background-color: blueviolet;
+width: 150px;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 40px;
+border-radius: 50px;
+cursor: pointer;
+font-weight: bold;
+}
+h1{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1rem;
+}

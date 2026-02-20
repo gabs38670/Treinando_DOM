@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./exe_25.js"defer></script>
+    <title>Treinando Dom</title>
+</head>
+<style>
+    form{
+        background-color:#FFAF9E;
+        width: 400px;
+       height: 400px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       flex-direction: column;
+       gap: 10px;
+       border-radius: 5px;
+    }
+    input{
+        width: 200px;
+        height: 22px;
+        border-radius: 5px;
+        border: none;
+        box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.1),0px 10px 15px -3px rgba(0,0,0,0.1);
+    }
+    ::placeholder{
+        text-align: center;
+    }
+    button{
+        cursor: pointer;
+        
+    }
+</style>
+<body>
+   <form id="cadastro">
+  <input type="text" id="campo1" placeholder="Digite o nome">
+  <input type="email" id="campo1" placeholder="Digite o email">
+  <button type="button" id="botaoLimparJS">Limpar via JS</button>
+</form>
+</form>
+</body>
+</html>

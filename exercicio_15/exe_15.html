@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./exe_15.js" defer></script>
+    <title>Treinando Dom</title>
+</head>
+<style>
+    body {
+  background-color: white;
+  color: black;
+  transition: background-color 0.5s, color 0.5s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+</style>
+<body>
+    <h1>Bem-vindo ao meu site</h1>
+  <p>Treinando Javascript aprendendo a manipular o Dom.</p>
+  <button id="btnMudar">Alternar Modo Noturno</button>
+</body>
+</html>
